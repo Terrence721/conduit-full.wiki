@@ -1,0 +1,7 @@
+Vitest throughout. **214 backend tests passing**, `tsc --noEmit` clean, 0 lint errors, as of the last full backend phase — the entire backend, `models`/`migrations`/`helpers`/`middleware`/`controllers`/`routes`/`seeders`/`index.ts`, is tested. `vitest.config.js` splits into a `backend` project (plain `environment: "node"`, no `jsdom`) and a `frontend` project (stays inert until real frontend test files exist), so backend tests no longer pay for `jsdom`/`setupTests.js` they never used.
+
+**Real in-memory SQLite over hand-stubbed mocks.** `testUtils/testDb.js` runs an actual in-memory SQLite Sequelize instance against the real models, used for every controller test — controllers like `articles.js` touch too many Sequelize methods for per-method mocking to stay maintainable, and a real (if in-memory) DB catches things a mock can't.
+
+**Every fix in this repo is proven meaningful the same way**: deliberately revert it, watch the specific test fail against the original bug, then restore. Not just written and assumed — actually re-run in the broken state first. This is the standard applied across [Models and Migrations](./⭐-Models-and-Migrations), [Helpers](./⭐-Helpers), [Middleware](./⭐-Middleware), and [Controllers](./⭐-Controllers) alike.
+
+Route-layer tests use `supertest` for real HTTP calls through the actual middleware chain rather than re-testing controller logic — see [Routes](./⭐-Routes) for the `.ts`-interop lessons that testing this layer surfaced.
