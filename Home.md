@@ -2,7 +2,7 @@ An independently modernized fork of the RealWorld **Conduit** example app — a 
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, the issue/PR that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/conduit-full#readme) and [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) in the main repo.
 
-**Status:** backend complete — 214 tests passing, 100% TypeScript, 0 open CodeQL alerts. Frontend in progress, TypeScript from file one — see `todo.md` for exact status.
+**Status:** backend complete — 214 tests passing, 100% TypeScript, 0 open CodeQL alerts. Frontend in progress, TypeScript from file one — services and context layers done, components started — see `todo.md` for exact status.
 
 ## Backend
 
@@ -14,7 +14,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 
 ## Frontend
 
-Still being built one file at a time — config/tooling, helpers, shared types, and 12 of ~16 planned API service modules done. No dedicated wiki page yet since no layer of it is finished; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
+Still being built one file at a time — config/tooling, helpers, shared types, all 16 planned API service modules, and both context files (`AuthContext`, `FeedContext`) done. Components layer started (2 of ~24). No dedicated wiki page yet since no layer of it is finished; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
 
 ## Process
 
