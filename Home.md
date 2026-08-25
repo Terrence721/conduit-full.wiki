@@ -14,7 +14,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 
 ## Frontend
 
-Still being built one file at a time — config/tooling, helpers, shared types, all 16 planned API service modules, and both context files (`AuthContext`, `FeedContext`) done. Components layer started (2 of ~24). No dedicated wiki page yet since no layer of it is finished; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
+Still being built one file at a time — config/tooling, helpers, shared types, all 16 planned API service modules, and both context files (`AuthContext`, `FeedContext`) done. Components layer is 8 of ~24. No dedicated wiki page yet since no layer of it is finished; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
 
 ## Process
 
@@ -25,4 +25,4 @@ Still being built one file at a time — config/tooling, helpers, shared types, 
 ## Elsewhere
 
 - [GitHub Project board](https://github.com/users/Terrence721/projects/4)
-- [Portfolio hub](https://terrence721.github.io/) — listed as an in-progress 4th card until a real case-study page exists
+- [Portfolio hub](https://terrence721.github.io/) — listed as a 4th project card; see this repo's own [`portfolio.html`](https://terrence721.github.io/conduit-full/portfolio.html) for the full case study
