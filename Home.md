@@ -2,7 +2,7 @@ An independently modernized fork of the RealWorld **Conduit** example app — a 
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, the issue/PR that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/conduit-full#readme) and [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) in the main repo.
 
-**Status:** full stack complete — backend and frontend both done, TypeScript throughout, 214/214 backend tests passing, 0 open CodeQL alerts, and the whole app verified running end to end against a real Postgres database — see `todo.md` for exact status.
+**Status:** full stack complete — backend and frontend both done, TypeScript throughout, 228/228 backend tests passing, 15/15 frontend tests passing, 0 open CodeQL alerts, and the whole app verified running end to end against a real Postgres database. A DRY/SOLID audit (2026-09-07) is also mostly closed out, 19 of 20 real findings fixed — see `todo.md` for exact status.
 
 ## Backend
 
@@ -14,7 +14,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 
 ## Frontend
 
-Built one file at a time, TypeScript from file one — config/tooling, helpers, shared types, all 16 planned API service modules, both context files (`AuthContext`, `FeedContext`), all 31 components, all 12 route pages, and the app entry point (`App.tsx`/`main.tsx`) are all done. No dedicated wiki page yet; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
+Built one file at a time, TypeScript from file one — config/tooling, helpers, shared types, all 16 planned API service modules, both context files (`AuthContext`, `FeedContext`), all 32 components, all 12 route pages, and the app entry point (`App.tsx`/`main.tsx`) are all done. No dedicated wiki page yet; see [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) for the current file-by-file record.
 
 ## Process
 
