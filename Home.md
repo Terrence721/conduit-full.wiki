@@ -2,7 +2,7 @@ An independently modernized fork of the RealWorld **Conduit** example app — a 
 
 This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`todo.md`, the issue/PR that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/conduit-full#readme) and [`todo.md`](https://github.com/Terrence721/conduit-full/blob/main/todo.md) in the main repo.
 
-**Status:** full stack complete — backend and frontend both done, TypeScript throughout, 228/228 backend tests passing, 15/15 frontend tests passing, 0 open CodeQL alerts, and the whole app verified running end to end against a real Postgres database. A DRY/SOLID audit (2026-09-07) is also mostly closed out, 19 of 20 real findings fixed — see `todo.md` for exact status.
+**Status:** full stack complete — backend and frontend both done, TypeScript throughout, 228/228 backend tests passing, 38/38 frontend tests passing, 0 open CodeQL alerts, and the whole app verified running end to end against a real Postgres database. Two DRY/SOLID audits are complete: the 2026-09-07 production-code audit (20/20 findings fixed) and a 2026-09-18 test-file audit (10 of 11 findings fixed, 1 reviewed and deliberately rejected) — see `todo.md` for exact status.
 
 ## Backend
 
